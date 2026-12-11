@@ -41,3 +41,17 @@
 - Au premier affichage, on économise environ 4,2 Mo (galerie 0,39 Mo, `nina.png` 2,1 Mo, `camera.png` 1,6 Mo), qui ne sont plus téléchargés tant que l'utilisateur ne défile pas. Le chargement initial ne comprend plus que le carrousel (0,52 Mo) et l'icône.
 - Le LCP doit s'améliorer, car la bande passante est réservée à la première slide.
 - L'alerte Lighthouse « Defer offscreen images » doit disparaître.
+
+## 3. Mesures avant / après (PageSpeed + WAVE)
+
+**Ce que j'ai fait** : j'ai mesuré le site avec PageSpeed Insights (mobile et bureau) avant toute modification, puis après l'optimisation des images. J'ai aussi passé WAVE sur la version d'origine. Les captures sont dans `rapport/avant/` et `rapport/apres images/`.
+
+**Pourquoi** : pour vérifier le gain réel et garder une base de comparaison pour la suite.
+
+**Résultat**
+- Performances : **66 → 91** en mobile, **61 → 95** en bureau.
+- Accessibilité (68), SEO (73) et Bonnes pratiques (100) n'ont pas changé, ce qui est normal puisque seules les images ont été modifiées.
+- WAVE avant : 17 erreurs (11 images sans `alt`, 3 champs sans label, pas de `<title>` ni de `lang`), 3 erreurs de contraste et un AIM Score de 4,7/10.
+- L'« avant » correspond au site de base fourni par OpenClassrooms (`openclassrooms-student-center.github.io/Nina-Carducci-Dev/`) et l'« après » à ma version optimisée (`naphiye.github.io/ocr_3/`).
+
+**Prochaine étape** : l'accessibilité et le SEO (`alt`, labels, `<title>`, `lang`, contrastes, meta description).
