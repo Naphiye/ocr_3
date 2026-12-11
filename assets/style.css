@@ -6,6 +6,10 @@ body {
 	font-family: 'Inter';
 	font-style: normal;
 }
+/* Les attributs width/height servent au ratio (anti-CLS) ; la taille réelle vient du CSS */
+img {
+	height: auto;
+}
 .top-header {
 	background-color: white;
 	position: sticky;
