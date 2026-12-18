@@ -89,7 +89,8 @@ img {
 	font-style: italic;
 	width: 60%;
 }
-#about-me p {
+/* L’introduction est un <p> stylé en titre : on l’exclut de cette règle */
+#about-me p:not(.about-me__introduction) {
 	width: 80%;
 	font-size: 14px;
 }
@@ -259,7 +260,7 @@ input[type="submit"] {
 		margin-top: 0;
 		margin-bottom: 1em;
 	}
-	#about-me h6, #about-me p {
+	#about-me .about-me__introduction, #about-me p {
 		width: 100%;
 	}
 }
