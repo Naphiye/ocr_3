@@ -106,7 +106,8 @@ img {
 	justify-content: center;
 }
 .nav-pills .nav-link.active, .nav-pills .show > .nav-link {
-	color: #fff;
+	/* Texte noir sur le doré : contraste 9,87:1 (le blanc ne donnait que 2,12:1) */
+	color: #000;
 	background-color: #BEB45A;
 	border-radius:0 ;
 }
